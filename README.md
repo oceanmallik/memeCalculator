@@ -1,6 +1,6 @@
 # 🧮 Meme Calculator
 
-A calculator that absolutely refuses to do math correctly.
+A calculator that absolutely refuses to do math correctly. :D
 
 Inspired by legendary internet moments like:
 - `2 + 2 = 5`

@@ -5,6 +5,7 @@ A calculator that absolutely refuses to do math correctly. :D
 Inspired by legendary internet moments like:
 - `2 + 2 = 5`
 - `9 + 10 = 21`
+- `1 + 1 = 11`
 
 This calculator proudly ignores reality and embraces meme logic.
 
@@ -24,8 +25,3 @@ This calculator proudly ignores reality and embraces meme logic.
 Instead of calculating real answers, the calculator:
 - Overrides specific inputs with meme results  
 - Returns answers that are *funny*, not *correct*
-
-Example:
-```text
-2 + 2 = 5
-9 + 10 = 21
